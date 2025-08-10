@@ -1,0 +1,9 @@
+#Les variables d'environnements
+.env
+
+#Le dossier des packages
+
+/node_modules
+
+#Fichiers uploaders
+/uploads
